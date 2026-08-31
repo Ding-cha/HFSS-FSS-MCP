@@ -150,6 +150,14 @@ python test_fss_features.py
 
 FSS 测试会真实启动 HFSS，创建周期单元、旋转/镜像结构、矩形阵列、圆周阵列、周期边界、Floquet 端口、Setup 和扫频，随后保存到 `test_output/` 并关闭本次启动的 AEDT。运行前请确认许可证可用。
 
+参数化 FR4 金属十字架 FSS 示例：
+
+```powershell
+python examples/create_fr4_cross_fss.py
+```
+
+该示例通过 MCP 创建 10 mm 周期、1.6 mm FR4 基板和有限电导率铜十字架，并配置周期边界、Floquet 端口、10 GHz 自适应设置及 6–14 GHz 扫频。
+
 ## 项目结构
 
 ```text
@@ -162,6 +170,8 @@ FSS 测试会真实启动 HFSS，创建周期单元、旋转/镜像结构、矩�
 ├── requirements.txt
 ├── register_codex.bat
 ├── start_server.bat
+├── examples/
+│   └── create_fr4_cross_fss.py
 └── test_*.py
 ```
 
